@@ -1,10 +1,10 @@
 <div align="center">
 <picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/transparent/dark/hero-static.png">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/transparent/hero-reduced.png">
   <source media="(prefers-color-scheme: light)" srcset="assets/transparent/light/hero.gif">
   <source media="(prefers-color-scheme: dark)" srcset="assets/transparent/dark/hero.gif"><img src="assets/transparent/dark/hero.gif" alt="ZOA.EXE — Frontend Developer, Web / App. 헤드셋과 안경을 쓴 고양이의 픽셀 작업실" width="1200" align="top">
 </picture>
-<br><a href="#user-content-selected-works"><picture><source media="(max-width: 600px)" srcset="assets/transparent/dark/taskbar-works-mobile.png"><source media="(prefers-color-scheme: light)" srcset="assets/transparent/light/taskbar-works.png"><source media="(prefers-color-scheme: dark)" srcset="assets/transparent/dark/taskbar-works.png"><img src="assets/transparent/dark/taskbar-works.png" width="20%" align="top" alt="Works"></picture></a><a href="#user-content-tech-stack"><picture><source media="(max-width: 600px)" srcset="assets/transparent/dark/taskbar-stack-mobile.png"><source media="(prefers-color-scheme: light)" srcset="assets/transparent/light/taskbar-stack.png"><source media="(prefers-color-scheme: dark)" srcset="assets/transparent/dark/taskbar-stack.png"><img src="assets/transparent/dark/taskbar-stack.png" width="20%" align="top" alt="Stack"></picture></a><a href="#user-content-agent-workflows"><picture><source media="(max-width: 600px)" srcset="assets/transparent/dark/taskbar-ai-mobile.png"><source media="(prefers-color-scheme: light)" srcset="assets/transparent/light/taskbar-ai.png"><source media="(prefers-color-scheme: dark)" srcset="assets/transparent/dark/taskbar-ai.png"><img src="assets/transparent/dark/taskbar-ai.png" width="20%" align="top" alt="AI"></picture></a><a href="#user-content-experience"><picture><source media="(max-width: 600px)" srcset="assets/transparent/dark/taskbar-experience-mobile.png"><source media="(prefers-color-scheme: light)" srcset="assets/transparent/light/taskbar-experience.png"><source media="(prefers-color-scheme: dark)" srcset="assets/transparent/dark/taskbar-experience.png"><img src="assets/transparent/dark/taskbar-experience.png" width="20%" align="top" alt="Experience"></picture></a><a href="#user-content-contact"><picture><source media="(max-width: 600px)" srcset="assets/transparent/dark/taskbar-contact-mobile.png"><source media="(prefers-color-scheme: light)" srcset="assets/transparent/light/taskbar-contact.png"><source media="(prefers-color-scheme: dark)" srcset="assets/transparent/dark/taskbar-contact.png"><img src="assets/transparent/dark/taskbar-contact.png" width="20%" align="top" alt="Contact"></picture></a>
+<br><a href="#user-content-selected-works"><picture><source media="(prefers-color-scheme: light)" srcset="assets/transparent/light/taskbar-works.png"><source media="(prefers-color-scheme: dark)" srcset="assets/transparent/dark/taskbar-works.png"><img src="assets/transparent/dark/taskbar-works.png" width="20%" align="top" alt="Works"></picture></a><a href="#user-content-tech-stack"><picture><source media="(prefers-color-scheme: light)" srcset="assets/transparent/light/taskbar-stack.png"><source media="(prefers-color-scheme: dark)" srcset="assets/transparent/dark/taskbar-stack.png"><img src="assets/transparent/dark/taskbar-stack.png" width="20%" align="top" alt="Stack"></picture></a><a href="#user-content-agent-workflows"><picture><source media="(prefers-color-scheme: light)" srcset="assets/transparent/light/taskbar-ai.png"><source media="(prefers-color-scheme: dark)" srcset="assets/transparent/dark/taskbar-ai.png"><img src="assets/transparent/dark/taskbar-ai.png" width="20%" align="top" alt="AI"></picture></a><a href="#user-content-experience"><picture><source media="(prefers-color-scheme: light)" srcset="assets/transparent/light/taskbar-experience.png"><source media="(prefers-color-scheme: dark)" srcset="assets/transparent/dark/taskbar-experience.png"><img src="assets/transparent/dark/taskbar-experience.png" width="20%" align="top" alt="Experience"></picture></a><a href="#user-content-contact"><picture><source media="(prefers-color-scheme: light)" srcset="assets/transparent/light/taskbar-contact.png"><source media="(prefers-color-scheme: dark)" srcset="assets/transparent/dark/taskbar-contact.png"><img src="assets/transparent/dark/taskbar-contact.png" width="20%" align="top" alt="Contact"></picture></a>
 </div>
 
 <div align="center">
@@ -30,7 +30,7 @@
 
 <a id="selected-works"></a>
 
-## <picture><source media="(prefers-color-scheme: light)" srcset="assets/transparent/light/works.png"><source media="(prefers-color-scheme: dark)" srcset="assets/transparent/dark/works.png"><img src="assets/transparent/dark/works.png" width="24" height="24" alt=""></picture> Selected Works
+## <picture><source media="(prefers-color-scheme: light)" srcset="assets/transparent/light/works.png"><source media="(prefers-color-scheme: dark)" srcset="assets/transparent/dark/works.png"><img src="assets/transparent/dark/works.png" width="24" height="24" align="absmiddle" alt=""></picture> Selected Works
 
 <table>
   <tr>
@@ -64,7 +64,7 @@
 
 <a id="tech-stack"></a>
 
-## <picture><source media="(prefers-color-scheme: light)" srcset="assets/transparent/light/stack.png"><source media="(prefers-color-scheme: dark)" srcset="assets/transparent/dark/stack.png"><img src="assets/transparent/dark/stack.png" width="24" height="24" alt=""></picture> Tech Stack
+## <picture><source media="(prefers-color-scheme: light)" srcset="assets/transparent/light/stack.png"><source media="(prefers-color-scheme: dark)" srcset="assets/transparent/dark/stack.png"><img src="assets/transparent/dark/stack.png" width="24" height="24" align="absmiddle" alt=""></picture> Tech Stack
 
 **Languages**
 
@@ -127,7 +127,7 @@
 
 <a id="agent-workflows"></a>
 
-## <picture><source media="(prefers-color-scheme: light)" srcset="assets/transparent/light/agents.png"><source media="(prefers-color-scheme: dark)" srcset="assets/transparent/dark/agents.png"><img src="assets/transparent/dark/agents.png" width="24" height="24" alt=""></picture> Agent Workflows
+## <picture><source media="(prefers-color-scheme: light)" srcset="assets/transparent/light/agents.png"><source media="(prefers-color-scheme: dark)" srcset="assets/transparent/dark/agents.png"><img src="assets/transparent/dark/agents.png" width="24" height="24" align="absmiddle" alt=""></picture> Agent Workflows
 
 <p>
 <picture><source media="(prefers-color-scheme: light)" srcset="assets/transparent/light/badges/claude-code.png"><source media="(prefers-color-scheme: dark)" srcset="assets/transparent/dark/badges/claude-code.png"><img src="assets/transparent/dark/badges/claude-code.png" alt="Claude Code" height="30"></picture>
@@ -155,7 +155,7 @@
 
 <a id="experience"></a>
 
-## <picture><source media="(prefers-color-scheme: light)" srcset="assets/transparent/light/experience.png"><source media="(prefers-color-scheme: dark)" srcset="assets/transparent/dark/experience.png"><img src="assets/transparent/dark/experience.png" width="24" height="24" alt=""></picture> Experience
+## <picture><source media="(prefers-color-scheme: light)" srcset="assets/transparent/light/experience.png"><source media="(prefers-color-scheme: dark)" srcset="assets/transparent/dark/experience.png"><img src="assets/transparent/dark/experience.png" width="24" height="24" align="absmiddle" alt=""></picture> Experience
 
 | Period | Work |
 | :--- | :--- |
@@ -165,7 +165,7 @@
 
 <a id="contact"></a>
 
-## <picture><source media="(prefers-color-scheme: light)" srcset="assets/transparent/light/contact.png"><source media="(prefers-color-scheme: dark)" srcset="assets/transparent/dark/contact.png"><img src="assets/transparent/dark/contact.png" width="24" height="24" alt=""></picture> Contact
+## <picture><source media="(prefers-color-scheme: light)" srcset="assets/transparent/light/contact.png"><source media="(prefers-color-scheme: dark)" srcset="assets/transparent/dark/contact.png"><img src="assets/transparent/dark/contact.png" width="24" height="24" align="absmiddle" alt=""></picture> Contact
 
 <p><a href="https://zoa-portfolio.vercel.app/"><picture><source media="(prefers-color-scheme: light)" srcset="assets/transparent/light/links/portfolio.png"><source media="(prefers-color-scheme: dark)" srcset="assets/transparent/dark/links/portfolio.png"><img src="assets/transparent/dark/links/portfolio.png" height="36" alt="Portfolio"></picture></a> <a href="mailto:followzoa@gmail.com"><picture><source media="(prefers-color-scheme: light)" srcset="assets/transparent/light/links/email.png"><source media="(prefers-color-scheme: dark)" srcset="assets/transparent/dark/links/email.png"><img src="assets/transparent/dark/links/email.png" height="36" alt="Email"></picture></a> <a href="https://codingchyo.tistory.com/"><picture><source media="(prefers-color-scheme: light)" srcset="assets/transparent/light/links/blog.png"><source media="(prefers-color-scheme: dark)" srcset="assets/transparent/dark/links/blog.png"><img src="assets/transparent/dark/links/blog.png" height="36" alt="Blog"></picture></a> <a href="https://github.com/thecheeziest"><picture><source media="(prefers-color-scheme: light)" srcset="assets/transparent/light/links/github.png"><source media="(prefers-color-scheme: dark)" srcset="assets/transparent/dark/links/github.png"><img src="assets/transparent/dark/links/github.png" height="36" alt="GitHub"></picture></a></p>
 
