@@ -6,3 +6,5 @@
 - Identity and closing: original selectable Unicode/ASCII character art, not raster images; rendered by the platform's native monospace font fallback.
 - Project thumbnails: existing user-owned portfolio images, copied unchanged.
 - Portfolio capture: screenshot of the user's own public portfolio.
+
+Transparent light/dark variants: original pixel UI re-rendered with alpha backgrounds. Cat artwork backgrounds extracted using built-in imagegen. Eye-blink animation and mint/pink decoration timing retained.
