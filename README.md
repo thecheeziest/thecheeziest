@@ -3,7 +3,7 @@
   <source media="(prefers-reduced-motion: reduce)" srcset="assets/hero-static.png">
   <img src="assets/hero.gif" alt="ZOA.EXE — Frontend Developer, Web / App. 헤드셋과 안경을 쓴 고양이의 픽셀 작업실" width="1200" align="top">
 </picture>
-<br><a href="#selected-works"><picture><source media="(max-width: 600px)" srcset="assets/taskbar-works-mobile.png"><img src="assets/taskbar-works.png" width="20%" align="top" alt="Works"></picture></a><a href="#tech-stack"><picture><source media="(max-width: 600px)" srcset="assets/taskbar-stack-mobile.png"><img src="assets/taskbar-stack.png" width="20%" align="top" alt="Stack"></picture></a><a href="#agent-workflows"><picture><source media="(max-width: 600px)" srcset="assets/taskbar-ai-mobile.png"><img src="assets/taskbar-ai.png" width="20%" align="top" alt="AI"></picture></a><a href="#experience"><picture><source media="(max-width: 600px)" srcset="assets/taskbar-experience-mobile.png"><img src="assets/taskbar-experience.png" width="20%" align="top" alt="Experience"></picture></a><a href="#contact"><picture><source media="(max-width: 600px)" srcset="assets/taskbar-contact-mobile.png"><img src="assets/taskbar-contact.png" width="20%" align="top" alt="Contact"></picture></a>
+<br><a href="#user-content-selected-works"><picture><source media="(max-width: 600px)" srcset="assets/taskbar-works-mobile.png"><img src="assets/taskbar-works.png" width="20%" align="top" alt="Works"></picture></a><a href="#user-content-tech-stack"><picture><source media="(max-width: 600px)" srcset="assets/taskbar-stack-mobile.png"><img src="assets/taskbar-stack.png" width="20%" align="top" alt="Stack"></picture></a><a href="#user-content-agent-workflows"><picture><source media="(max-width: 600px)" srcset="assets/taskbar-ai-mobile.png"><img src="assets/taskbar-ai.png" width="20%" align="top" alt="AI"></picture></a><a href="#user-content-experience"><picture><source media="(max-width: 600px)" srcset="assets/taskbar-experience-mobile.png"><img src="assets/taskbar-experience.png" width="20%" align="top" alt="Experience"></picture></a><a href="#user-content-contact"><picture><source media="(max-width: 600px)" srcset="assets/taskbar-contact-mobile.png"><img src="assets/taskbar-contact.png" width="20%" align="top" alt="Contact"></picture></a>
 </div>
 
 <div align="center">
@@ -26,6 +26,8 @@
 </pre>
 
 </div>
+
+<a id="selected-works"></a>
 
 ## <img src="assets/works.png" width="24" height="24" alt=""> Selected Works
 
@@ -58,6 +60,8 @@
     </td>
   </tr>
 </table>
+
+<a id="tech-stack"></a>
 
 ## <img src="assets/stack.png" width="24" height="24" alt=""> Tech Stack
 
@@ -120,6 +124,8 @@
 
 </details>
 
+<a id="agent-workflows"></a>
+
 ## <img src="assets/agents.png" width="24" height="24" alt=""> Agent Workflows
 
 <p>
@@ -146,6 +152,8 @@
 
 </details>
 
+<a id="experience"></a>
+
 ## <img src="assets/experience.png" width="24" height="24" alt=""> Experience
 
 | Period | Work |
@@ -153,6 +161,8 @@
 | 2026.02 – Present | React Native 앱 · 운영 웹 · iOS·Android 배포 |
 | 2023.09 – 2025.09 | React 관리자 웹 단독 개발 · SvelteKit 전환 · 공통 UI 문서화 |
 | 2018.05 – 2022.09 | 브랜드 기획 · 런칭 · 상세페이지·패키지 디자인 |
+
+<a id="contact"></a>
 
 ## <img src="assets/contact.png" width="24" height="24" alt=""> Contact
 
